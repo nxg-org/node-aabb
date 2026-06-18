@@ -1,5 +1,5 @@
 {
-  "name": "aabb",
+  "name": "node-aabb",
   "version": "0.1.0",
   "description": "Axis-aligned bounding box math for JavaScript",
   "main": "lib/index.js",
