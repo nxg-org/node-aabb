@@ -4,6 +4,12 @@
 
 Axis-aligned bounding box math for JavaScript.
 
+## Install
+
+```sh
+npm install node-aabb
+```
+
 ## Usage
 
 ```js
@@ -40,3 +46,4 @@ The package exports the `AABB` class as both a named and default export.
 ## History
 
 This package was split out from [`@nxg-org/mineflayer-util-plugin`](https://github.com/nxg-org/mineflayer-util-plugin).
+The npm package is named `node-aabb` because the unscoped `aabb` package name is already owned on npm.
