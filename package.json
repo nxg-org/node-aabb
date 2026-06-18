@@ -6,7 +6,6 @@
   "types": "lib/index.d.ts",
   "scripts": {
     "build": "tsc",
-    "prepare": "npm run build",
     "prepublishOnly": "npm test",
     "test": "npm run build && node test/aabb.test.js"
   },
